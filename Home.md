@@ -32,7 +32,7 @@ Para download acesse o repositório github no link:
 https://github.com/MarceloMaurin/MNote2
 
 Documentação
-https://maurinsoft.com.br/?p=22922/
+https://maurinsoft.com.br/?page_id=63
 
 Instalador
 Para Baixar instalador
