@@ -1,3 +1,6 @@
+[MNote – Versão 2.29]
+29 de dezembro de 2023
+Na versão 2.29, foram realizados as seguintes modificações: Diversas correções em relação a versão anterior, com melhor estabilidade.  <br/>
 
 
 [MNote – Versão 2.22](http://maurinsoft.com.br:8082/index.php/2023/01/14/mnote-versao-2-22/)
