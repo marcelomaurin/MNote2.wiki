@@ -91,5 +91,35 @@ Instaladores: Los instaladores para diferentes plataformas están disponibles en
 Para más información o para ver ejemplos de MNote2 en acción, puede visitar el sitio web oficial en http://maurinsoft.com.br/index.php/docs/mnote2-2/visao-geral/exemplos-de-execucao/.
 
 
+# German:
 
+Das MNote2-Projekt ist ein einfacher, plattformübergreifender Texteditor. Entwickelt, um die Fähigkeit von Lazarus zur Entwicklung plattformübergreifender Projekte zu demonstrieren, unterstützt MNote2 derzeit Linux X86, Windows und Raspberry PI 3. Die Kompatibilität mit MAC wurde jedoch aufgrund der Ausrüstungskosten eingestellt, wobei nur historische Versionen für diese Plattform verfügbar sind.
+
+Wichtige Informationen über MNote2:
+
+Versionen für Linux: Version 2.13 ist jetzt mit einem 64-Bit-Binär verfügbar und kann als Debian-Paket heruntergeladen werden. Es gibt eine Präsentation des Projekts für Linux Ubuntu 64-Bit.
+
+Downloads: Die Software kann vom [GitHub-Repository](https://github.com/MarceloMaurin/MNote2) heruntergeladen werden.
+
+Dokumentation: Die Projektdokumentation ist verfügbar unter https://maurinsoft.com.br/?page_id=63.
+
+Installationsprogramme: Installationsprogramme für verschiedene Plattformen sind im [GitHub-Repository](https://github.com/MarceloMaurin/MNote2/tree/master/bin) in spezifischen Bereichen für MAC (ältere Versionen, jetzt veraltet), Linux, Windows und Raspberry PI 3 verfügbar.
+
+Weitere Informationen oder Beispiele für die Anwendung von MNote2 finden Sie auf der offiziellen Website unter http://maurinsoft.com.br/index.php/docs/mnote2-2/visao-geral/exemplos-de-execucao/.
+
+# Arabisch:
+
+مشروع MNote2 هو محرر نصوص بسيط ومتعدد المنصات. تم تطويره لإظهار قدرة Lazarus على تطوير المشاريع متعددة المنصات، ويدعم MNote2 حاليًا Linux X86 وWindows وRaspberry PI 3. ومع ذلك، تم إيقاف التوافق مع MAC بسبب تكاليف المعدات، مع ترك الإصدارات التاريخية فقط متاحة لهذه المنصة.
+
+المعلومات الرئيسية حول MNote2:
+
+إصدارات لنظام Linux: الإصدار 2.13 متاح الآن مع ثنائي 64 بت ويمكن تنزيله كحزمة Debian. هناك عرض تقديمي للمشروع لنظام Linux Ubuntu 64 بت.
+
+التنزيلات: يمكن تنزيل البرنامج من [مستودع GitHub](https://github.com/MarceloMaurin/MNote2).
+
+التوثيق: التوثيق الخاص بالمشروع متاح على https://maurinsoft.com.br/?page_id=63.
+
+برامج التثبيت: برامج التثبيت لمختلف المنصات متوفرة في [مستودع GitHub](https://github.com/MarceloMaurin/MNote2/tree/master/bin) في أقسام محددة لنظام MAC (الإصدارات القديمة، والتي أصبحت الآن مهجورة) وLinux وWindows وRaspberry PI 3.
+
+لمزيد من المعلومات أو لرؤية أمثلة على استخدام MNote2، يمكنك زيارة الموقع الرسمي على http://maurinsoft.com.br/index.php/docs/mnote2-2/visao-geral/exemplos-de-execucao/.
 
