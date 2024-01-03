@@ -1,8 +1,10 @@
+
+[MNote – Versão 2.30]
+1 de janeiro de 2024
+Na versão 2.30, Implementação de tools Mquery2 e melhorias no CHATGPT bem como no Stress Web API  <br/>
 [MNote – Versão 2.29]
 29 de dezembro de 2023
 Na versão 2.29, foram realizados as seguintes modificações: Diversas correções em relação a versão anterior, com melhor estabilidade.  <br/>
-
-
 [MNote – Versão 2.22](http://maurinsoft.com.br:8082/index.php/2023/01/14/mnote-versao-2-22/)
 14 de janeiro de 2023
 Na versão 2.22, foram realizados as seguintes modificações: O novo instalador para windows esta pronto na pasta: https://github.com/marcelomaurin/MNote2/tree/master/bin  <br/>
