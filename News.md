@@ -1,3 +1,10 @@
+[MNote – Versão 2.40]
+Agosto de 2025
+Correção em diversas funcionalidades, otimização de código e refatoração usando IA de diversas units.
+Melhoria no algoritmo da lib chatgpt.pas mantendo o padrão do projeto principal.
+Ajuste na comunicação das conversas anteriores, melhorando a resposta do que foi falado.
+Implementação da funcionalidade de Projeto, que permiti usar a IA para codificação.
+Melhoria e diversas correções no MQuery, fazendo ajustes para esta funcionalidade.
 
 [MNote – Versão 2.30]
 1 de janeiro de 2024
