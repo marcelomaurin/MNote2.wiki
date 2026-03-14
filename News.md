@@ -1,3 +1,9 @@
+[MNote – Versão 2.53]
+Março de 2026
+Versão com melhorias na IA, onde é possivel analisar projetos complexos, usando a IA, inclusive pdf , doc , xls, csv entre outros documentos. 
+Tambem é possível analisar projetos, documentando os mesmos, bem como criar dicionário de dados de documentos SQLite, Postgres, Mysql.
+Cruzando estas informações com banco de dados e fontes do projeto, encontrar erros e propor melhorias.
+
 [MNote – Versão 2.40]
 Agosto de 2025
 Correção em diversas funcionalidades, otimização de código e refatoração usando IA de diversas units.
